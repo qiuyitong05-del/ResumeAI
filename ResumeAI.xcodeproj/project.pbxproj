@@ -1,0 +1,315 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DED72DAB194E45438F804A3E /* ResumeAIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3A1B474D8244D1A8423230; };
+		FFC72315A677433E885DCB22 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B4FF2C63EAC4BB284540D86; };
+		8ACB9E60DC1E4EE6AE107EBB /* Info.plist in Sources */ = {isa = PBXBuildFile; fileRef = B2839A9499234AEBA107C745; };
+		0E5B0F38A4AB458893DA97F0 /* ResumeModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4294BDD9DA2E4F7CB8C3FF4E; };
+		BADC976E029D4F1D809ED3F2 /* AIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2349D9CC555A42FB9ED9DEFE; };
+		34499ECD1E454F44AA0206AC /* PDFService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48B0DFEDBB794003AB0562AC; };
+		7FE1CA43376941358AC7ED63 /* ResumeTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C19D2E7F65A4685A7474C26; };
+		966EFC132FF34CC7A123543B /* ResumeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 934CC31A4C604E6AB6E8843E; };
+		8FAD97C413164994B54E2267 /* InputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E738B8B197141C584FC7833; };
+		CC7F72B7AC394F36AC32DFCD /* EditResumeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80C5274F23B443CBBDAA39F9; };
+		F49316EFA1894CAE9AB40274 /* Assets.xcassets in Sources */ = {isa = PBXBuildFile; fileRef = 8220902ACBB348E3AF681C9C; };
+		A1000000000000000000001 /* ImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000001; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA3A1B474D8244D1A8423230 /* ResumeAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResumeAIApp.swift; sourceTree = "<group>"; };
+		9B4FF2C63EAC4BB284540D86 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B2839A9499234AEBA107C745 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4294BDD9DA2E4F7CB8C3FF4E /* ResumeModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResumeModels.swift; sourceTree = "<group>"; };
+		2349D9CC555A42FB9ED9DEFE /* AIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIService.swift; sourceTree = "<group>"; };
+		48B0DFEDBB794003AB0562AC /* PDFService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFService.swift; sourceTree = "<group>"; };
+		1C19D2E7F65A4685A7474C26 /* ResumeTemplate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResumeTemplate.swift; sourceTree = "<group>"; };
+		934CC31A4C604E6AB6E8843E /* ResumeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResumeViewModel.swift; sourceTree = "<group>"; };
+		4E738B8B197141C584FC7833 /* InputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputView.swift; sourceTree = "<group>"; };
+		80C5274F23B443CBBDAA39F9 /* EditResumeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditResumeView.swift; sourceTree = "<group>"; };
+		8220902ACBB348E3AF681C9C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F1000000000000000000001 /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
+		6E43A2FB08C14C1D8111540F /* ResumeAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ResumeAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		41A434EE6CD54686A879F71C = {
+			isa = PBXGroup;
+			children = (
+				C03F8A4E3843400E9DD685CC,
+				13848E1718FC4E36B294E312,
+			);
+			sourceTree = "<group>";
+		};
+		C03F8A4E3843400E9DD685CC /* ResumeAI */ = {
+			isa = PBXGroup;
+			children = (
+				AA3A1B474D8244D1A8423230 /* ResumeAIApp.swift */,
+				9B4FF2C63EAC4BB284540D86 /* ContentView.swift */,
+				B2839A9499234AEBA107C745 /* Info.plist */,
+				18F3726291D1480D912302B7 /* Views */,
+				6D5A559449174563BA75B729 /* ViewModels */,
+				D8391072DCF149D6961CDC9B /* Services */,
+				CA8CB5C529F24D6EA5768914 /* Models */,
+				EBF981686361457FBBF34AC3 /* Utils */,
+				8220902ACBB348E3AF681C9C /* Assets.xcassets */,
+			);
+			path = ResumeAI;
+			sourceTree = "<group>";
+		};
+		18F3726291D1480D912302B7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4E738B8B197141C584FC7833 /* InputView.swift */,
+				80C5274F23B443CBBDAA39F9 /* EditResumeView.swift */,
+				F1000000000000000000001 /* ImagePicker.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		6D5A559449174563BA75B729 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				934CC31A4C604E6AB6E8843E /* ResumeViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		D8391072DCF149D6961CDC9B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2349D9CC555A42FB9ED9DEFE /* AIService.swift */,
+				48B0DFEDBB794003AB0562AC /* PDFService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CA8CB5C529F24D6EA5768914 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4294BDD9DA2E4F7CB8C3FF4E /* ResumeModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		EBF981686361457FBBF34AC3 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				1C19D2E7F65A4685A7474C26 /* ResumeTemplate.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		13848E1718FC4E36B294E312 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6E43A2FB08C14C1D8111540F /* ResumeAI.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A8F74B5F6D1B4CA4A541D4E7 /* ResumeAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E2ABF1C2F84A4DFEBBA3401B;
+			buildPhases = (
+				8736305DE3644925BF58AF18 /* Sources */,
+				8620A887EC5A411E9A216511 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ResumeAI;
+			productName = ResumeAI;
+			productReference = 6E43A2FB08C14C1D8111540F;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		54B4A930660445958B01750D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 9989B7109C594F139BDA8881;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 41A434EE6CD54686A879F71C;
+			productRefGroup = 13848E1718FC4E36B294E312;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A8F74B5F6D1B4CA4A541D4E7 /* ResumeAI */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8736305DE3644925BF58AF18 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DED72DAB194E45438F804A3E /* ResumeAIApp.swift in Sources */,
+				FFC72315A677433E885DCB22 /* ContentView.swift in Sources */,
+				0E5B0F38A4AB458893DA97F0 /* ResumeModels.swift in Sources */,
+				BADC976E029D4F1D809ED3F2 /* AIService.swift in Sources */,
+				34499ECD1E454F44AA0206AC /* PDFService.swift in Sources */,
+				7FE1CA43376941358AC7ED63 /* ResumeTemplate.swift in Sources */,
+				966EFC132FF34CC7A123543B /* ResumeViewModel.swift in Sources */,
+				8FAD97C413164994B54E2267 /* InputView.swift in Sources */,
+				CC7F72B7AC394F36AC32DFCD /* EditResumeView.swift in Sources */,
+				A1000000000000000000001 /* ImagePicker.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8620A887EC5A411E9A216511 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F49316EFA1894CAE9AB40274 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2B6566E654FF44B68921397D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		EC1AED006A82498F94D25499 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		88455FA0F445409B9175F90B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QGV3RMY477;
+				INFOPLIST_FILE = ResumeAI/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.resumeai.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		68FA3EDEDF344BA18CE60769 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QGV3RMY477;
+				INFOPLIST_FILE = ResumeAI/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.resumeai.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9989B7109C594F139BDA8881 /* Build config list for PBXProject "ResumeAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B6566E654FF44B68921397D /* Debug */,
+				EC1AED006A82498F94D25499 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E2ABF1C2F84A4DFEBBA3401B /* Build config list for PBXNativeTarget "ResumeAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88455FA0F445409B9175F90B /* Debug */,
+				68FA3EDEDF344BA18CE60769 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 54B4A930660445958B01750D /* Project object */;
+}

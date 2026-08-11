@@ -1,0 +1,8 @@
+# Xcode 构建产物
+build/
+DerivedData/
+xcuserdata/
+*.pcm
+*.o
+*.dSYM
+.DS_Store
